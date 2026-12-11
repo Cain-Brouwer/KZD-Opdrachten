@@ -1,17 +1,20 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
-  <component name="AirChatToolWindow" selected="0mcfbhun1dr8fcyuf0j37bfhz">
-    <tab path="4/acp.dynamic.6163702e6f70656e636f6465/3547505f/0mcfbhun1dr8fcyuf0j37bfhz" version="24" tabKey="0mcfbhun1dr8fcyuf0j37bfhz" projectHash="3547505f" sessionWorkspaceId="$PROJECT_DIR$" projectDirectory="$PROJECT_DIR$" sessionWorkingDirectory="$PROJECT_DIR$" localSessionId="local:e078914b-ef2c-434f-ad0e-64c4926a4828" threadIdentity="acp.dynamic.6163702e6f70656e636f6465:ses_e114f5d47ffe16KLQYxJmM7Elf" launchTargetId="acp.v1.6163702e6f70656e636f6465" threadId="ses_e114f5d47ffe16KLQYxJmM7Elf" threadTitle="Slider van 3 afbeeldingen" threadActivity="READY">
-      <launchProfile name="" agentId="acp.dynamic.6163702e6f70656e636f6465" launchMode="DEFAULT" launchTargetId="acp.v1.6163702e6f70656e636f6465" interactionSurfaceId="native" reasoningEffort="AUTO" />
+  <component name="AirChatToolWindow" selected="dwxkvhwc6if7xsgwpy0peqigy">
+    <tab path="4/acp.dynamic.6163702e6f70656e636f64652d6d656e746f72/3547505f/dwxkvhwc6if7xsgwpy0peqigy" version="24" tabKey="dwxkvhwc6if7xsgwpy0peqigy" projectHash="3547505f" sessionWorkspaceId="$PROJECT_DIR$" projectDirectory="$PROJECT_DIR$" localSessionId="local:84fa97d3-e70a-4f7a-941c-3feb49a11198" threadIdentity="acp.dynamic.6163702e6f70656e636f64652d6d656e746f72:local:84fa97d3-e70a-4f7a-941c-3feb49a11198" launchTargetId="acp.v1.6163702e6f70656e636f64652d6d656e746f72" threadId="local:84fa97d3-e70a-4f7a-941c-3feb49a11198" threadTitle="Hoe verder met CardSection.svelte" threadActivity="READY">
+      <launchProfile name="OpenCode Mentor" agentId="acp.dynamic.6163702e6f70656e636f64652d6d656e746f72" launchMode="DEFAULT" launchTargetId="acp.v1.6163702e6f70656e636f64652d6d656e746f72" interactionSurfaceId="native" modelId="opencode/flint-40b-free" modelDisplayName="OpenCode / Flint 40B Free" reasoningEffort="AUTO" />
     </tab>
   </component>
   <component name="AutoImportSettings">
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="887ea2a2-9041-4c98-bd4e-2321e73b2e3d" name="Changes" comment="feat: enhance SliderSection to support multiple images with dynamic navigation">
+    <list default="true" id="887ea2a2-9041-4c98-bd4e-2321e73b2e3d" name="Changes" comment="feat: implement dynamic navigation for multiple images in SliderSection">
+      <change afterPath="$PROJECT_DIR$/my-app/src/lib/components/elements/SingleCard.svelte" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/src/lib/getCategories.ts" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/my-app/static/categories.json" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/my-app/src/lib/components/content/SliderSection.svelte" beforeDir="false" afterPath="$PROJECT_DIR$/my-app/src/lib/components/content/SliderSection.svelte" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/my-app/src/lib/components/content/CardSection.svelte" beforeDir="false" afterPath="$PROJECT_DIR$/my-app/src/lib/components/content/CardSection.svelte" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -19,6 +22,7 @@
     <option name="LAST_RESOLUTION" value="IGNORE" />
   </component>
   <component name="EmbeddingIndexingInfo">
+    <option name="cachedIndexableFilesCount" value="52" />
     <option name="fileBasedEmbeddingIndicesEnabled" value="true" />
   </component>
   <component name="FileTemplateManagerImpl">
@@ -59,61 +63,61 @@
   </component>
   <component name="NextEditCompletionFeaturesState">
     <decayedCancelled>
-      <entry key="MS100" value="1.0" />
-      <entry key="MS500" value="1.0" />
-      <entry key="S2" value="1.000000000084838" />
-      <entry key="S5" value="1.0000936784578502" />
-      <entry key="S10" value="1.0101953555928707" />
-      <entry key="S30" value="1.5983816522084915" />
-      <entry key="S60" value="4.023760465443917" />
-      <entry key="M2" value="8.700528478717425" />
-      <entry key="M5" value="15.826985498563797" />
-      <entry key="M10" value="29.02916441070828" />
-      <entry key="M15" value="49.109282247018065" />
-      <entry key="M30" value="117.11497076696531" />
-      <entry key="H1" value="224.78872668135696" />
-      <entry key="H2" value="398.6098931886996" />
-      <entry key="H4" value="635.0717862635042" />
-      <entry key="D1" value="1065.6864963766297" />
-      <entry key="W1" value="1178.6492110443708" />
+      <entry key="MS100" value="1.0000701119433186" />
+      <entry key="MS500" value="1.2358364588033268" />
+      <entry key="S2" value="2.8116608963809275" />
+      <entry key="S5" value="3.8921263254943526" />
+      <entry key="S10" value="4.396990988571082" />
+      <entry key="S30" value="4.789603277669917" />
+      <entry key="S60" value="5.226959284299675" />
+      <entry key="M2" value="9.08574652707204" />
+      <entry key="M5" value="32.3793835401229" />
+      <entry key="M10" value="78.94094579529049" />
+      <entry key="M15" value="118.96896210263364" />
+      <entry key="M30" value="193.43957474018373" />
+      <entry key="H1" value="256.73731746865224" />
+      <entry key="H2" value="301.83649637080845" />
+      <entry key="H4" value="342.1279571678907" />
+      <entry key="D1" value="966.3156029454103" />
+      <entry key="W1" value="1570.478449527065" />
     </decayedCancelled>
     <decayedSelected>
-      <entry key="MS100" value="4.091359841930845E-131" />
-      <entry key="MS500" value="8.36322027506224E-27" />
-      <entry key="S2" value="3.024080751719159E-7" />
-      <entry key="S5" value="0.0024673874621174985" />
-      <entry key="S10" value="0.04967282766788906" />
-      <entry key="S30" value="0.3704669289514058" />
-      <entry key="S60" value="0.6598627740827948" />
-      <entry key="M2" value="1.0101250205395944" />
-      <entry key="M5" value="1.4952746371505674" />
-      <entry key="M10" value="2.177100676727622" />
-      <entry key="M15" value="3.256339179111705" />
-      <entry key="M30" value="7.638416403515286" />
-      <entry key="H1" value="15.8237204099393" />
-      <entry key="H2" value="29.80229905415754" />
-      <entry key="H4" value="48.07921146440207" />
-      <entry key="D1" value="79.56730988747236" />
-      <entry key="W1" value="87.56771969916721" />
+      <entry key="MS100" value="5.813517813274472E-36" />
+      <entry key="MS500" value="8.971969767874869E-8" />
+      <entry key="S2" value="0.017307006244577785" />
+      <entry key="S5" value="0.19737347167513877" />
+      <entry key="S10" value="0.44426734257129996" />
+      <entry key="S30" value="0.7631565579643275" />
+      <entry key="S60" value="0.8927811458283458" />
+      <entry key="M2" value="1.2026959060304867" />
+      <entry key="M5" value="2.523079585216563" />
+      <entry key="M10" value="4.790280643532964" />
+      <entry key="M15" value="6.850324111949664" />
+      <entry key="M30" value="11.006876815292353" />
+      <entry key="H1" value="14.74533036299918" />
+      <entry key="H2" value="17.422040828190976" />
+      <entry key="H4" value="19.93533440659204" />
+      <entry key="D1" value="64.7764378944837" />
+      <entry key="W1" value="108.36755092162691" />
     </decayedSelected>
     <decayedShown>
-      <entry key="MS100" value="9.724125879816147E-6" />
-      <entry key="MS500" value="0.09944206046936481" />
-      <entry key="S2" value="0.5615555641090989" />
-      <entry key="S5" value="0.7963226842459858" />
-      <entry key="S10" value="0.949598890011995" />
-      <entry key="S30" value="1.9276495669428924" />
-      <entry key="S60" value="4.661126822797995" />
-      <entry key="M2" value="9.698200361498843" />
-      <entry key="M5" value="17.315937601566574" />
-      <entry key="M10" value="31.19643909412767" />
-      <entry key="M15" value="52.34900696879648" />
-      <entry key="M30" value="124.72430916121122" />
-      <entry key="H1" value="240.5800577128506" />
-      <entry key="H2" value="428.3830264019502" />
-      <entry key="H4" value="683.1286712864058" />
-      <entry key="D1" value="1145.2479429718085" />
-      <entry key="W1" value="1266.216016258605" />
+      <entry key="MS100" value="0.8766650960653194" />
+      <entry key="MS500" value="1.201913291486342" />
+      <entry key="S2" value="2.797933807275455" />
+      <entry key="S5" value="4.030663352887539" />
+      <entry key="S10" value="4.778851689404916" />
+      <entry key="S30" value="5.517167242855829" />
+      <entry key="S60" value="6.098829775109146" />
+      <entry key="M2" value="10.27392318121017" />
+      <entry key="M5" value="34.887924714948035" />
+      <entry key="M10" value="83.71400757066667" />
+      <entry key="M15" value="125.80132305403012" />
+      <entry key="M30" value="204.43089281081592" />
+      <entry key="H1" value="271.4719513397355" />
+      <entry key="H2" value="319.2521569029195" />
+      <entry key="H4" value="362.059377870301" />
+      <entry key="D1" value="1031.0880811017926" />
+      <entry key="W1" value="1678.8449753819461" />
     </decayedShown>
   </component>
   <component name="ProjectColorInfo">{
@@ -125,64 +129,31 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent"><![CDATA[{
-  "keyToString": {
-    "ModuleVcsDetector.initialDetectionPerformed": "true",
-    "RunOnceActivity.MCP Project settings loaded": "true",
-    "RunOnceActivity.ShowReadmeOnStart": "true",
-    "RunOnceActivity.git.unshallow": "true",
-    "RunOnceActivity.typescript.service.memoryLimit.init": "true",
-    "git-widget-placeholder": "p2__opdracht1",
-    "javascript.preferred.runtime.type.id": "node",
-    "list.type.of.created.stylesheet": "CSS",
-    "node.js.detected.package.eslint": "true",
-    "node.js.selected.package.eslint": "(autodetect)",
-    "node.js.selected.package.tslint": "(autodetect)",
-    "nodejs_package_manager_path": "npm",
-    "python.packages.toolwindow.project.migrated.to.right.top.v2": "true",
-    "settings.editor.selected.configurable": "OxlintConfigurable",
-    "ts.external.directory.path": "/home/cainbrouwer/.local/share/JetBrains/Toolbox/apps/webstorm/plugins/javascript-plugin/jsLanguageServicesImpl/external"
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.MCP Project settings loaded&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.typescript.service.memoryLimit.init&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;p2__opdracht1&quot;,
+    &quot;javascript.preferred.runtime.type.id&quot;: &quot;node&quot;,
+    &quot;list.type.of.created.stylesheet&quot;: &quot;CSS&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.jshint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.jshint&quot;: &quot;&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;python.packages.toolwindow.project.migrated.to.right.top.v2&quot;: &quot;true&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;OxlintConfigurable&quot;,
+    &quot;ts.external.directory.path&quot;: &quot;/home/cainbrouwer/Projecten MBO Utrecht/Leerjaar 2/Periode 2/Frontend Development/opdracht1/my-app/node_modules/typescript/lib&quot;
   }
-}]]></component>
-  <component name="RunManager">
-    <configuration default="true" type="PythonConfigurationType" factoryName="Python">
-      <module name="opdracht1" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <envs>
-        <env name="PYTHONUNBUFFERED" value="1" />
-      </envs>
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <option name="SCRIPT_NAME" value="" />
-      <option name="PARAMETERS" value="" />
-      <option name="SHOW_COMMAND_LINE" value="false" />
-      <option name="EMULATE_TERMINAL" value="false" />
-      <option name="MODULE_MODE" value="false" />
-      <option name="REDIRECT_INPUT" value="false" />
-      <option name="INPUT_FILE" value="" />
-      <method v="2" />
-    </configuration>
-    <configuration default="true" type="Tox" factoryName="Tox">
-      <module name="opdracht1" />
-      <option name="ENV_FILES" value="" />
-      <option name="INTERPRETER_OPTIONS" value="" />
-      <option name="PARENT_ENVS" value="true" />
-      <option name="SDK_HOME" value="" />
-      <option name="WORKING_DIRECTORY" value="" />
-      <option name="IS_MODULE_SDK" value="false" />
-      <option name="ADD_CONTENT_ROOTS" value="true" />
-      <option name="ADD_SOURCE_ROOTS" value="true" />
-      <option name="RUN_TOOL" value="" />
-      <option name="RUN_AS_SCRIPT" value="" />
-      <method v="2" />
-    </configuration>
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$/my-app/static" />
+    </key>
   </component>
   <component name="SharedIndexes">
     <attachedChunks>
@@ -250,7 +221,13 @@
       <workItem from="1795001793179" duration="4954000" />
       <workItem from="1795507337236" duration="153000" />
       <workItem from="1795507508480" duration="1599000" />
-      <workItem from="1795599146403" duration="1621000" />
+      <workItem from="1795599146403" duration="2618000" />
+      <workItem from="1795618669895" duration="5472000" />
+      <workItem from="1795778981682" duration="93000" />
+      <workItem from="1795779634235" duration="1167000" />
+      <workItem from="1795817906143" duration="294000" />
+      <workItem from="1796046648058" duration="2298000" />
+      <workItem from="1796206289941" duration="6336000" />
     </task>
     <task id="LOCAL-00007" summary="feat: update Header component layout and add VCS configuration files">
       <option name="closed" value="true" />
@@ -300,7 +277,15 @@
       <option name="project" value="LOCAL" />
       <updated>1795599622941</updated>
     </task>
-    <option name="localTasksCounter" value="13" />
+    <task id="LOCAL-00013" summary="feat: implement dynamic navigation for multiple images in SliderSection">
+      <option name="closed" value="true" />
+      <created>1795601415866</created>
+      <option name="number" value="00013" />
+      <option name="presentableId" value="LOCAL-00013" />
+      <option name="project" value="LOCAL" />
+      <updated>1795601415867</updated>
+    </task>
+    <option name="localTasksCounter" value="14" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -320,6 +305,7 @@
     <MESSAGE value="feat: add slider image and navigation buttons" />
     <MESSAGE value="feat: enhance SliderSection with multiple images and improved navigation buttons" />
     <MESSAGE value="feat: enhance SliderSection to support multiple images with dynamic navigation" />
-    <option name="LAST_COMMIT_MESSAGE" value="feat: enhance SliderSection to support multiple images with dynamic navigation" />
+    <MESSAGE value="feat: implement dynamic navigation for multiple images in SliderSection" />
+    <option name="LAST_COMMIT_MESSAGE" value="feat: implement dynamic navigation for multiple images in SliderSection" />
   </component>
 </project>
